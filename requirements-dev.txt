@@ -1,0 +1,10 @@
+# Strumenti di sviluppo e build (versioni fissate).
+-r requirements.txt
+pytest==9.2.0
+pluggy==1.7.0
+iniconfig==2.3.1
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+altgraph==0.17.5
+macholib==1.16.4
+setuptools==84.2.1

@@ -1,0 +1,12 @@
+# Dipendenze dell'app (versioni fissate). Python 3.12, macOS arm64.
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1
+onnxruntime==1.32.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+Pillow==13.0.0
+pillow-heif==1.9.0
+# dipendenze indirette di onnxruntime
+flatbuffers==26.12.11
+packaging==26.4
+protobuf==7.37.0
