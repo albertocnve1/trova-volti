@@ -3,7 +3,29 @@
 App per macOS (Apple Silicon) che trova una persona in un album di foto.
 Lavora tutta in locale: nessuna foto e nessuna impronta esce dal computer, nessuna chiamata di rete.
 
-## Build
+## Scarica
+
+### [⬇︎ Scarica Trova Volti per Mac](https://github.com/albertocnve1/trova-volti/releases/latest/download/Trova-Volti-macOS.zip)
+
+Requisiti:
+- Mac con chip Apple (M1 o successivi);
+- macOS 14.4 o successivo.
+
+### Come installarla
+
+1. **Scarica l'app** con il link qui sopra.
+   - Con Safari lo zip si apre da solo: nella cartella Download trovi **Trova Volti**.
+   - Con altri browser, fai doppio clic sul file `Trova-Volti-macOS.zip` scaricato.
+2. **Spostala in Applicazioni**: trascina **Trova Volti** nella cartella Applicazioni.
+3. **Aprila la prima volta.** Al primo avvio macOS la blocca, perché non viene dall'App Store. Per sbloccarla:
+   1. apri Trova Volti; compare un avviso, premi **Fine**;
+   2. apri **Impostazioni di Sistema → Privacy e sicurezza**;
+   3. scorri in fondo alla pagina e premi **Apri comunque** accanto a "Trova Volti";
+   4. conferma con la password del Mac o con Touch ID, poi premi **Apri**.
+
+   Va fatto una volta sola: dalle volte successive l'app si apre normalmente.
+
+## Build (per chi sviluppa)
 
 Serve Python 3.12 per arm64 (`brew install python@3.12`). Poi:
 
